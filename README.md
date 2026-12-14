@@ -2,6 +2,8 @@
 
 An interactive study companion for a full artificial intelligence course. The atlas contains 24 browser-based 3D maps, one per lecture, with guided walkthroughs and exam-style practice questions.
 
+[Explore the atlas](https://kuromi1kow.github.io/cs640-3d-atlas/)
+
 ## Course topics
 
 - **Search** — state-space search, constraint satisfaction, rule-based systems, and adversarial search.
